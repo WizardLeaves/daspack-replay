@@ -1,0 +1,11 @@
+{
+  "measurements": 32,
+  "paper_cases": 9,
+  "same_error_budget_partial_pairs": 7,
+  "unpaired_unit_mismatch_cases": 2,
+  "six_codecs_reference_measurements": 24,
+  "all_roundtrips_and_bounds_verified": true,
+  "strict_reproduction": false,
+  "report": "/Volumes/ThinkBook Disk/Projects/daspack/paper_reproduction/PAPER_COMPARISON_REPORT.md",
+  "checked_utc": "2026-11-05T07:39:09.149911+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "quantization_bound_passed": true,
+  "max_mse_theory_relative_difference_pct": 0.20033997301496242,
+  "residual_variance_reduction_pct": 76.0763062667538,
+  "best_wavelet_levels": 1,
+  "best_lpc_configuration": {
+    "levels": 0,
+    "order": 3
+  },
+  "snr_paper_fit_reproduced": false,
+  "note": "Mechanism experiments use the separately documented quick subsets; not the all-channel measurements."
+}

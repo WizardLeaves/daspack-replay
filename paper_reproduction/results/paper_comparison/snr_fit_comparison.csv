@@ -1,0 +1,3 @@
+dataset,k,r2,unit,signal_window,noise_window,paper_k,paper_r2,status
+teide,0.0908583238395047,0.1932662817135022,nstrain,"(25.0, 50.0)","(0.0, 10.0)",0.013,0.95,not reproduced: raw signal and different windows/dither
+athens,0.094681181246552,0.5739093685893164,raw counts,"(25.0, 45.0)","(0.0, 15.0)",0.034,0.87,not comparable: uncalibrated counts and different windows/dither

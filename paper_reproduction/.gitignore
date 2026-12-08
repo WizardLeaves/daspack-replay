@@ -1,0 +1,8 @@
+.venv/
+_native/
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+results/tmp/
+vendor/
+plugins/

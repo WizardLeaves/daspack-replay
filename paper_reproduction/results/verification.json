@@ -1,0 +1,109 @@
+{
+  "profile": "quick mechanism suite + full-channel event comparison",
+  "notebooks": [
+    {
+      "file": "00_start_here.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "01_daspack_lossless.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "02_controlled_quantization.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "03_reversible_wavelet.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "04_lpc_and_pipeline.ipynb",
+      "code_cells": 4,
+      "executed_cells": 4,
+      "errors": 0
+    },
+    {
+      "file": "05_entropy_coding.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "06_gzip.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "07_zstd.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "08_jpeg2000.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "09_zfp.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "10_h5turbopfor.ipynb",
+      "code_cells": 2,
+      "executed_cells": 2,
+      "errors": 0
+    },
+    {
+      "file": "11_event_examples_and_snr.ipynb",
+      "code_cells": 3,
+      "executed_cells": 3,
+      "errors": 0
+    },
+    {
+      "file": "12_paper_summary.ipynb",
+      "code_cells": 5,
+      "executed_cells": 5,
+      "errors": 0
+    },
+    {
+      "file": "13_paper_result_comparison.ipynb",
+      "code_cells": 7,
+      "executed_cells": 7,
+      "errors": 0
+    }
+  ],
+  "errors": 0,
+  "unexecuted_cells": 0,
+  "embedded_images": 29,
+  "summary_measurements": 96,
+  "all_channel_measurements": 32,
+  "paper_case_pairs": 9,
+  "verified": true,
+  "summary_codecs": [
+    "daspack",
+    "gzip",
+    "h5turbopfor",
+    "jpeg2000",
+    "zfp",
+    "zstd"
+  ],
+  "png_files": 24,
+  "csv_files": 31,
+  "h5turbopfor": "original native filter compiled and verified on ARM64",
+  "full_profile": "all-channel event windows measured; 10-minute full Athens profile not executed",
+  "complete_paper_numerical_reproduction": false
+}

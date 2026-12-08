@@ -1,0 +1,10 @@
+case,paper_step,paper_cf,source
+Athens,lossless,2.8,§4.2
+Athens,2 nstrain/s,6.1,Fig.8
+Athens,8 nstrain/s,9.7,Fig.8
+Alboran,0.1 nstrain,6.6,Fig.9
+Alboran,1 nstrain,14.4,Fig.9
+Vinaroz,0.1 nstrain,5.7,Fig.10
+Vinaroz,1 nstrain,11.6,Fig.10
+Teide/La Palma event,0.1 nstrain,6.1,Fig.11
+Teide/La Palma event,4 nstrain,10.9,Fig.11

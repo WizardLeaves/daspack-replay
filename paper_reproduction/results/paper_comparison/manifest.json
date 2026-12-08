@@ -1,0 +1,166 @@
+{
+  "started_utc": "2026-11-05T07:25:08.933469+00:00",
+  "finished_utc": "2026-11-05T07:34:27.688102+00:00",
+  "scope": "every local channel in event windows, not all 15 paper datasets",
+  "case_settings": {
+    "alboran": [
+      0.1,
+      1.0
+    ],
+    "vinaroz": [
+      0.1,
+      1.0
+    ],
+    "teide": [
+      0.1,
+      4.0
+    ],
+    "athens": [
+      null,
+      2.0,
+      8.0
+    ]
+  },
+  "repeats": 3,
+  "block": [
+    2000,
+    2000
+  ],
+  "levels": 1,
+  "order": 2,
+  "paper_url": "https://arxiv.org/html/2507.16390v2",
+  "baseline_filter": "none",
+  "reference_numerator": "Athens 2 bytes/value; float cases 4 bytes/value (data remains float64)",
+  "actual_numerator": "actual source dtype bytes; full HDF5 container denominator",
+  "records": [
+    {
+      "name": "alboran",
+      "shape": [
+        5984,
+        6000
+      ],
+      "dtype": "float64",
+      "dt": 0.01,
+      "dx": 10.0,
+      "unit": "nstrain",
+      "source": "/Volumes/ThinkBook Disk/Projects/daspack/data/share_digital_csic/7M_S_20231005-214004_RAW.h5",
+      "start_channel": 0,
+      "start_sample": 0,
+      "sha256_selected_array": "0e9122ec39d1cb476c8c2a87031246122e9cdda5ebc1eb35b00eb5ed0a1c0110",
+      "metadata": {
+        "begin_time": "2023-10-05T21:40:04",
+        "dt_s": 0.01,
+        "dx_m": 10,
+        "selection": "all channels, entire public float file",
+        "preprocessing": "none; unfiltered raw",
+        "unit_basis": "paper case association; file has no explicit unit attribute"
+      }
+    },
+    {
+      "name": "vinaroz",
+      "shape": [
+        3488,
+        12000
+      ],
+      "dtype": "float64",
+      "dt": 0.01,
+      "dx": 10.0,
+      "unit": "nstrain",
+      "source": "/Volumes/ThinkBook Disk/Projects/daspack/data/share_digital_csic/ZI_C_20230609-102630_RAW.h5",
+      "start_channel": 0,
+      "start_sample": 0,
+      "sha256_selected_array": "8715e68d0dbb0d806bfe3104ded0f90ab274d378c1943495b1bba88b1aba4b96",
+      "metadata": {
+        "begin_time": "2023-06-09T10:26:30",
+        "dt_s": 0.01,
+        "dx_m": 10,
+        "selection": "all channels, entire public float file",
+        "preprocessing": "none; unfiltered raw",
+        "unit_basis": "paper case association; file has no explicit unit attribute"
+      }
+    },
+    {
+      "name": "teide",
+      "shape": [
+        2176,
+        12000
+      ],
+      "dtype": "float64",
+      "dt": 0.01,
+      "dx": 10.0,
+      "unit": "nstrain",
+      "source": "/Volumes/ThinkBook Disk/Projects/daspack/data/share_digital_csic/9G_P_20250606-115735_RAW.h5",
+      "start_channel": 0,
+      "start_sample": 0,
+      "sha256_selected_array": "4858cd7a4c885629b188c5fcc5d77e0f17414e158b95ca1fe974d53330b46dbf",
+      "metadata": {
+        "sampling_rate": 100.0,
+        "starttime": "2021-10-26T16:25:29.106606",
+        "selection": "all channels, entire public float file",
+        "preprocessing": "none; unfiltered raw",
+        "unit_basis": "paper case association; file has no explicit unit attribute"
+      }
+    },
+    {
+      "name": "athens",
+      "shape": [
+        12416,
+        3000
+      ],
+      "dtype": "int16",
+      "dt": 0.02,
+      "dx": 2.0,
+      "unit": "raw counts",
+      "source": "/Volumes/ThinkBook Disk/Projects/daspack/data/share_digital_csic/Athens_50Hz_20210923-070000.zip",
+      "start_channel": 0,
+      "start_sample": 0,
+      "sha256_selected_array": "330ddc5fdeaffa189ba7052adac5f0cdeeecf7fe5df2ac17e4d4683174dc3744",
+      "metadata": {
+        "selection": "all 12416 channels; two event files, 60 s",
+        "members": [
+          {
+            "member": "athens_50Hz_20210923_070633.378010.h5",
+            "raw": {
+              "AmpScaling": 1,
+              "NumberOfLoci": 12416,
+              "OriginalDataRate": 400,
+              "OutputDataRate": 50.0,
+              "RawDataUnit": "(nm/m)/s * Hz/m"
+            },
+            "data": {
+              "Count": 1500,
+              "PartEndTime": "2021-09-23T07:07:03.375510+00:00",
+              "PartStartTime": "2021-09-23T07:06:33.378010+00:00"
+            }
+          },
+          {
+            "member": "athens_50Hz_20210923_070703.378010.h5",
+            "raw": {
+              "AmpScaling": 1,
+              "NumberOfLoci": 12416,
+              "OriginalDataRate": 400,
+              "OutputDataRate": 50.0,
+              "RawDataUnit": "(nm/m)/s * Hz/m"
+            },
+            "data": {
+              "Count": 1500,
+              "PartEndTime": "2021-09-23T07:07:33.375510+00:00",
+              "PartStartTime": "2021-09-23T07:07:03.378010+00:00"
+            }
+          }
+        ],
+        "calibration": "unavailable: no conversion to nstrain/s",
+        "preprocessing": "none"
+      }
+    }
+  ],
+  "helper_sha256": "557f677d622716d3388c3406578b90b360e75baecabb697fcd3e09e836b970af",
+  "raw_manifests": [
+    "../paper_case_alboran_quick.json",
+    "../paper_case_vinaroz_quick.json",
+    "../paper_case_teide_quick.json",
+    "../paper_case_athens_quick.json"
+  ],
+  "strict_reproduction": false,
+  "helper_source_snapshot": "measurement_source.py"
+}
